@@ -1,4 +1,6 @@
-## Hi there 👋
+# MC. Jonathan Rafael Núñez Gálvez 👋
+## Maestría en Nanotecnología :microscope:
+## Ingeniero en teconolgías de la información :server:
 
 :computer: **Ingeniero de software freelance**
 :pencil: **a**
