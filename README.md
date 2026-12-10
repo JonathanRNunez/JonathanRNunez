@@ -1,5 +1,18 @@
 ## Hi there 👋
 
+:computer: **Ingeniero de software freelance**
+:pencil: **a**
+:eyeglasses: **a**
+:: **a**
+:: **a**
+
+### Vías de contacto
+
+### Portafolio
+
+### Experiencia
+
+
 <!--
 **JonathanRNunez/JonathanRNunez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
