@@ -107,15 +107,31 @@ Soy **Jonathan Rafael Núñez Galvez**. Soy Ingeniero en Tecnologías de la Info
 | [**proyecto-3**](https://github.com/JonathanRNunez) | EDITAR descripción | ![Stars](https://img.shields.io/github/stars/JonathanRNunez/JonathanRNunez?style=flat-square&color=f59e0b&label=%E2%98%85) |
 | [**proyecto-4**](https://github.com/JonathanRNunez) | EDITAR descripción | ![Stars](https://img.shields.io/github/stars/JonathanRNunez/JonathanRNunez?style=flat-square&color=f59e0b&label=%E2%98%85) | -->
 
+<!-- Badge anterior de SEDEC (sustituido por el banner de abajo).
 <p align="center">
   <a href="https://sedecmorelia.com/" title="SEDEC MORELIA"> 
     <img src="https://img.shields.io/badge/SEDEC%20MORELIA-57BBEF?style=for-the-badge" alt="SEDEC MORELIA" />
   </a>
 </p>
+-->
 
+<p align="center">
+  <a href="https://sedecmorelia.com/" title="SEDEC Morelia — Secretariado Diocesano de Catequesis">
+    <img src="./assets/sedec-banner.jpg" alt="SEDEC Morelia — Secretariado Diocesano de Catequesis" width="100%" />
+  </a>
+</p>
+
+<!-- Badge anterior de Casa Estructural (sustituido por el banner de abajo).
 <p align="center">
   <a href="https://casaestructural.com/" title="Esteban Hernandez, ingeniería estructural">
     <img src="https://img.shields.io/badge/Casa%20Estructural-0A3B3F?style=for-the-badge" alt="Casa Estructural" />
+  </a>
+</p>
+-->
+
+<p align="center">
+  <a href="https://casaestructural.com/" title="Esteban Hernandez — Ingeniería estructural">
+    <img src="./assets/casa-estructural-banner.jpg" alt="Casa Estructural — Esteban Hernandez, ingeniería estructural" width="100%" />
   </a>
 </p>
 
