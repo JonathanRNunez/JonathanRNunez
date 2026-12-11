@@ -5,16 +5,16 @@
 </div>
 
 <h3 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FBBF24&center=true&vCenter=true&width=640&lines=Hi+there%2C+I%27m+Jonathan;Jonathan+Rafael+Nunez+Galvez;Editar+esta+linea;Editar+esta+otra" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FBBF24&center=true&vCenter=true&width=640&lines=Hi+there%2C+I%27m+Jonathan;FullStack+Software+Developer;Desarrollador+de+Software+FullStack" alt="Typing SVG" />
 </h3>
 
 <p align="center">
-  <!-- EDITAR: cambia el href de LinkedIn -->
-  <a href="https://www.linkedin.com/in/EDITAR"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <!-- EDITAR: cambia el correo -->
-  <a href="mailto:EDITAR@correo.com"><img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <!-- EDITAR: cambia el sitio del portafolio -->
-  <a href="https://github.com/JonathanRNunez"><img src="https://img.shields.io/badge/Portfolio-Editar_enlace-F59E0B?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <!-- LinkedIn -->
+  <a href="https://www.linkedin.com/in/jonathanrafaelng"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <!-- Correo -->
+  <a href="mailto:ingejonathan@proton.me"><img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <!-- Portafolio -->
+  <a href="https://github.com/JonathanRNunez"><img src="https://img.shields.io/badge/Portfolio-Próximamente-F59E0B?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <img src="https://komarev.com/ghpvc/?username=JonathanRNunez&style=for-the-badge&color=10b981&label=Views" alt="Profile Views" />
 </p>
 
@@ -24,9 +24,9 @@
   </a>
 </p>
 
-<div align="center">
+<!-- <div align="center">
   <img src="./assets/marquee-skills.svg" alt="Tech Stack Marquee" width="100%" />
-</div>
+</div> -->
 
 <div align="center">
   <img src="./assets/divider-colorful.svg" alt="" width="100%" />
@@ -40,13 +40,18 @@
 ```yaml
 whoami:
   name: "Jonathan Rafael Núñez Galvez"
-  role: "EDITAR rol"
+  masters degree: "Nanotechnology"
+  mayor: "Information Technology Engineer"
+  role: "FullStack Software Developer"
+  years of experience: "More than 15 years"
   focus:
-    - "EDITAR"
-    - "EDITAR"
-    - "EDITAR"
+    - "Taking solutions from requirements through to a production environment"
+    - "AI & ML"
+    - "Full-Stack Software Development"
+    - "Learning DevOps"
   agents:
-    - "EDITAR"
+    - "Opencode • Cursor"
+    - "Codex • Kimicode"
   building: "EDITAR"
   site: "https://github.com/JonathanRNunez"
 ```
@@ -55,20 +60,29 @@ whoami:
 
 ### About Me
 
-<!-- EDITAR: sustituye este párrafo y las viñetas -->
+I am **Jonathan Rafael Núñez Galvez**. I am an Information Technology Engineer with a Master’s degree in Nanotechnology.
+- I have over 15 years of experience in programming and developing full-stack software and solutions.
+- I have led development teams of up to 8 people.
+- I specialize in the analysis, improvement, and optimization of processes.
+- I have developed projects for companies, manufacturing facilities, churches, and private schools.
+- My expertise includes software development, database architecture, and Linux/VPS infrastructure management.
+- I focus on problem-solving and enhancing business efficiency through software.
 
-Soy **Jonathan Rafael Núñez Galvez**. Este texto es un marcador para que lo reescribas.
+### Sobre mí
 
-- EDITAR viñeta 1
-- EDITAR viñeta 2
-- EDITAR viñeta 3
-- EDITAR viñeta 4
+Soy **Jonathan Rafael Núñez Galvez**. Soy Ingeniero en Tecnologías de la Información con una Maestría en Nanotecnología.
+- Llevo más de 15 años programando y desarrollando software y soluciones FullStack.
+- He liderado equipos de desarrollo de hasta 8 personas.
+- Análisis, mejora y optimización de procesos.
+- He desarrollado proyectos para empresas, fábricas, iglesias y escuelas privadas.
+- He llevado a cabo desarrollo de software, arquitectura de bases de datos, gestión de infraestructura Linux/VPS.
+- Resolución de problemas, lo que y mejorar la eficiencia de las empresas por medio de software.
 
 <div align="center">
   <img src="./assets/divider-colorful.svg" alt="" width="100%" />
 </div>
 
-### Tech Stack & Coding Agents
+<!-- ### Tech Stack & Coding Agents
 
 <p align="center">
   <img src="./assets/tech-stack-labeled.svg" alt="Tech Stack Logos with Labels" width="576" />
@@ -76,22 +90,34 @@ Soy **Jonathan Rafael Núñez Galvez**. Este texto es un marcador para que lo re
 
 <p align="center">
   <img src="./assets/coding-agents-labeled.svg" alt="Coding Agents" width="440" />
-</p>
+</p> -->
 
-<div align="center">
+<!-- <div align="center">
   <img src="./assets/divider-colorful.svg" alt="" width="100%" />
-</div>
+</div> -->
 
-### Featured Projects
+### Some of my Projects -- Algunos de mis proyectos
 
 <!-- EDITAR: cambia nombre, enlace, descripción y el repo de cada badge -->
 
-| Project | Description | Stats |
+<!-- | Project | Description | Stats |
 | :--- | :--- | :--- |
 | [**proyecto-1**](https://github.com/JonathanRNunez) | EDITAR descripción | ![Stars](https://img.shields.io/github/stars/JonathanRNunez/JonathanRNunez?style=flat-square&color=f59e0b&label=%E2%98%85) |
 | [**proyecto-2**](https://github.com/JonathanRNunez) | EDITAR descripción | ![Stars](https://img.shields.io/github/stars/JonathanRNunez/JonathanRNunez?style=flat-square&color=f59e0b&label=%E2%98%85) |
 | [**proyecto-3**](https://github.com/JonathanRNunez) | EDITAR descripción | ![Stars](https://img.shields.io/github/stars/JonathanRNunez/JonathanRNunez?style=flat-square&color=f59e0b&label=%E2%98%85) |
-| [**proyecto-4**](https://github.com/JonathanRNunez) | EDITAR descripción | ![Stars](https://img.shields.io/github/stars/JonathanRNunez/JonathanRNunez?style=flat-square&color=f59e0b&label=%E2%98%85) |
+| [**proyecto-4**](https://github.com/JonathanRNunez) | EDITAR descripción | ![Stars](https://img.shields.io/github/stars/JonathanRNunez/JonathanRNunez?style=flat-square&color=f59e0b&label=%E2%98%85) | -->
+
+<p align="center">
+  <a href="https://sedecmorelia.com/" title="SEDEC MORELIA"> 
+    <img src="https://img.shields.io/badge/SEDEC%20MORELIA-57BBEF?style=for-the-badge" alt="SEDEC MORELIA" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://casaestructural.com/" title="Esteban Hernandez, ingeniería estructural">
+    <img src="https://img.shields.io/badge/Casa%20Estructural-0A3B3F?style=for-the-badge" alt="Casa Estructural" />
+  </a>
+</p>
 
 <div align="center">
   <img src="./assets/divider-colorful.svg" alt="" width="100%" />
@@ -113,11 +139,11 @@ Soy **Jonathan Rafael Núñez Galvez**. Este texto es un marcador para que lo re
   <img src="https://streak-stats.demolab.com/?user=JonathanRNunez&theme=tokyonight&hide_border=true" alt="GitHub Streak Stats" />
 </div>
 
-<div align="center">
+<!-- <div align="center">
   <img src="./assets/divider-colorful.svg" alt="" width="100%" />
-</div>
+</div> -->
 
-### My Top Songs — <sub><i>EDITAR subtítulo</i></sub>
+<!-- ### My Top Songs — <sub><i>EDITAR subtítulo</i></sub>
 
 <p align="center">
   <a href="https://open.spotify.com/"><img src="./assets/song-1.svg?v=1" alt="Editar canción 1" width="380" /></a>
@@ -129,23 +155,38 @@ Soy **Jonathan Rafael Núñez Galvez**. Este texto es un marcador para que lo re
 <p align="center">
   <a href="https://open.spotify.com/"><img src="https://img.shields.io/badge/Spotify-Editar_playlist_1-F59E0B?style=for-the-badge&logo=spotify&logoColor=white" alt="Playlist 1" /></a>
   <a href="https://open.spotify.com/"><img src="https://img.shields.io/badge/Spotify-Editar_playlist_2-10B981?style=for-the-badge&logo=spotify&logoColor=white" alt="Playlist 2" /></a>
-</p>
+</p> -->
 
 <div align="center">
   <img src="./assets/divider-colorful.svg" alt="" width="100%" />
 </div>
 
-### Let's Connect
+### Let's Connect -- Pongámonos en contacto
 
-- **EDITAR** motivo de contacto 1
-- **EDITAR** motivo de contacto 2
-- **EDITAR** motivo de contacto 3
-- **GitHub:** [JonathanRNunez](https://github.com/JonathanRNunez)
+- **Correo:** ingejonathan@proton.me 📫
+- **Linkedin:** [jonathanrafaelng](https://www.linkedin.com/in/jonathanrafaelng) 💬
+- **GitHub:** [JonathanRNunez](https://github.com/JonathanRNunez) :github:
+- **Portafolio:** Próximamente 🔭 ...
 
-> *"EDITAR frase de cierre."*
+<!-- > *"EDITAR frase de cierre."* -->
 
 <div align="center">
   <a href="https://github.com/JonathanRNunez" title="GitHub de Jonathan Rafael Núñez Galvez">
     <img src="./assets/footer-colorful.svg" alt="Footer" width="100%" />
   </a>
 </div>
+
+<!--
+**JonathanRNunez/JonathanRNunez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+
+Here are some ideas to get you started:
+
+- 🔭 I’m currently working on ...
+- 🌱 I’m currently learning ...
+- 👯 I’m looking to collaborate on ...
+- 🤔 I’m looking for help with ...
+- 💬 Ask me about ...
+- 📫 How to reach me: ...
+- 😄 Pronouns: ...
+- ⚡ Fun fact: ...
+-->
