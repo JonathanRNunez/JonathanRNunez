@@ -52,7 +52,7 @@ whoami:
   agents:
     - "Opencode • Cursor"
     - "Codex • Kimicode"
-  building: "EDITAR"
+  building: "Soon..."
   site: "https://github.com/JonathanRNunez"
 ```
 
