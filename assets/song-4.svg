@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="74" viewBox="0 0 380 74" fill="none">
+  <style>
+    @keyframes eq1 { 0%, 100% { transform: scaleY(0.32); } 50% { transform: scaleY(1); } }
+    @keyframes eq2 { 0%, 100% { transform: scaleY(0.95); } 50% { transform: scaleY(0.3); } }
+    @keyframes eq3 { 0%, 100% { transform: scaleY(0.45); } 50% { transform: scaleY(0.95); } }
+    .b1 { transform-box: fill-box; transform-origin: center bottom; will-change: transform; animation: eq1 0.85s ease-in-out infinite; }
+    .b2 { transform-box: fill-box; transform-origin: center bottom; will-change: transform; animation: eq2 0.72s ease-in-out infinite; }
+    .b3 { transform-box: fill-box; transform-origin: center bottom; will-change: transform; animation: eq3 0.98s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) { .b1, .b2, .b3 { animation: none; } }
+  </style>
+  <rect x="1" y="1" width="378" height="72" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <text x="20" y="42" text-anchor="middle" font-family="'Fira Code', monospace" font-size="12.5" font-weight="800" fill="#8b949e">04</text>
+  <rect x="36" y="15" width="44" height="44" rx="6" fill="#3b0764" stroke="#30363d"/>
+  <text x="58" y="42" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#fde68a">EDIT</text>
+  <text x="96" y="34" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#f0f6fc">Editar canción 4</text>
+  <text x="96" y="51" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" fill="#8b949e">Editar artista</text>
+  <g transform="translate(348, 29)">
+    <rect class="b1" x="0" y="0" width="3" height="16" rx="1" fill="#1DB954"/>
+    <rect class="b2" x="5.5" y="0" width="3" height="16" rx="1" fill="#fde047"/>
+    <rect class="b3" x="11" y="0" width="3" height="16" rx="1" fill="#38bdf8"/>
+  </g>
+</svg>

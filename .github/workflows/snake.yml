@@ -1,0 +1,39 @@
+name: Generate Contribution Snake
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths-ignore:
+      - "dist/**"
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate github-contribution-grid-snake.svg
+        uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-contribution-grid-snake.svg?color_snake=#f59e0b&color_dots=#ebedf0,#fde68a,#fbbf24,#f59e0b,#d97706
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#f59e0b&color_dots=#161b22,#7c2d12,#d97706,#f59e0b,#fde047
+
+      - name: Apply growing-snake logic (+1 segment every 2 contributions)
+        run: node scripts/grow_snake.js dist/github-contribution-grid-snake.svg dist/github-contribution-grid-snake-dark.svg
+
+      - name: Commit and push snake SVGs
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          git add dist/github-contribution-grid-snake.svg dist/github-contribution-grid-snake-dark.svg
+          git diff --quiet && git diff --cached --quiet || (git commit -m "chore: update contribution snake" && git push)

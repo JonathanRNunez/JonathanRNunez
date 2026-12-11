@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="20" viewBox="0 0 840 20" fill="none" shape-rendering="crispEdges">
+  <style>
+    @keyframes twinkleA { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+    @keyframes twinkleB { 0%, 100% { opacity: 0.4; } 50% { opacity: 1; } }
+    @keyframes hop { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-2px); } }
+    .ta { animation: twinkleA 2s steps(2) infinite; }
+    .tb { animation: twinkleB 2s steps(2) infinite; }
+    .hop { animation: hop 1.6s steps(2) infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .ta, .tb, .hop { animation: none; }
+    }
+  </style>
+  <!-- Left stepped colorful pixels -->
+  <rect x="40" y="9" width="280" height="2" fill="#30363d"/>
+  <rect x="520" y="9" width="280" height="2" fill="#30363d"/>
+
+  <!-- Colorful retro pixel blocks in center -->
+  <rect x="340" y="7" width="12" height="6" fill="#ef4444" class="hop"/>
+  <rect x="342" y="7" width="4" height="2" fill="#fca5a5"/>
+
+  <rect x="368" y="7" width="12" height="6" fill="#f59e0b" class="ta"/>
+  <rect x="370" y="7" width="4" height="2" fill="#fde68a"/>
+
+  <rect x="396" y="7" width="12" height="6" fill="#10b981" class="hop"/>
+  <rect x="398" y="7" width="4" height="2" fill="#6ee7b7"/>
+
+  <!-- Center star -->
+  <rect x="418" y="5" width="4" height="10" fill="#fde047" class="tb"/>
+  <rect x="415" y="8" width="10" height="4" fill="#fde047" class="tb"/>
+
+  <rect x="432" y="7" width="12" height="6" fill="#38bdf8" class="hop"/>
+  <rect x="434" y="7" width="4" height="2" fill="#bae6fd"/>
+
+  <rect x="460" y="7" width="12" height="6" fill="#a78bfa" class="ta"/>
+  <rect x="462" y="7" width="4" height="2" fill="#ddd6fe"/>
+
+  <rect x="488" y="7" width="12" height="6" fill="#f472b6" class="hop"/>
+  <rect x="490" y="7" width="4" height="2" fill="#fbcfe8"/>
+</svg>

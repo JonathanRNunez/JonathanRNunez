@@ -1,0 +1,259 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="168" viewBox="0 0 280 56" fill="none" shape-rendering="crispEdges">
+<style>
+  @keyframes flameFlicker { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-1px); } }
+  @keyframes emberRise { 0% { transform: translateY(0px); opacity: 1; } 100% { transform: translateY(-7px); opacity: 0; } }
+  @keyframes smokeRise1 { 0% { transform: translate(0px, 0px); opacity: 0.6; } 100% { transform: translate(4px, -9px); opacity: 0; } }
+  @keyframes smokeRise2 { 0% { transform: translate(0px, 0px); opacity: 0.45; } 100% { transform: translate(6px, -11px); opacity: 0; } }
+  @keyframes starBlink { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+  @keyframes tailWag { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-1px); } }
+  @keyframes actorBob { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-1px); } }
+
+  /* Smooth linear horizontal patrol with proper pause and flip-turn */
+  @keyframes robotMove {
+    0%   { transform: translateX(54px); }
+    44%  { transform: translateX(116px); }
+    50%  { transform: translateX(116px); }
+    94%  { transform: translateX(54px); }
+    100% { transform: translateX(54px); }
+  }
+  @keyframes robotFlip {
+    0%, 46%   { transform: scaleX(1); }
+    47%, 96%  { transform: scaleX(-1); }
+    97%, 100% { transform: scaleX(1); }
+  }
+
+  @keyframes dogMove {
+    0%   { transform: translateX(212px); }
+    44%  { transform: translateX(156px); }
+    50%  { transform: translateX(156px); }
+    94%  { transform: translateX(212px); }
+    100% { transform: translateX(212px); }
+  }
+  @keyframes dogFlip {
+    0%, 46%   { transform: scaleX(-1); }
+    47%, 96%  { transform: scaleX(1); }
+    97%, 100% { transform: scaleX(-1); }
+  }
+
+  .flame-flicker { animation: flameFlicker 0.5s steps(2) infinite; }
+  .ember-rise { animation: emberRise 1.6s steps(5) infinite; }
+  .smoke-1 { animation: smokeRise1 2.8s linear infinite; }
+  .smoke-2 { animation: smokeRise2 2.8s linear 1.4s infinite; }
+  .s1 { animation: starBlink 2.2s steps(2) infinite; }
+  .s2 { animation: starBlink 2.8s steps(2) 0.9s infinite; }
+  .tail-wag { animation: tailWag 0.3s steps(2) infinite; }
+  .actor-bob { animation: actorBob 0.45s steps(2) infinite; }
+
+  .robot-patrol { animation: robotMove 9s linear infinite; }
+  .robot-flip { animation: robotFlip 9s steps(1) infinite; }
+  .dog-patrol { animation: dogMove 7.5s linear infinite; }
+  .dog-flip { animation: dogFlip 7.5s steps(1) infinite; }
+
+  @media (prefers-reduced-motion: reduce) {
+    .flame-flicker, .ember-rise, .smoke-1, .smoke-2, .s1, .s2,
+    .tail-wag, .actor-bob, .robot-patrol, .robot-flip, .dog-patrol, .dog-flip {
+      animation: none !important;
+    }
+    .robot-patrol { transform: translateX(85px); }
+    .dog-patrol { transform: translateX(185px); }
+    .dog-flip { transform: scaleX(-1); }
+  }
+</style>
+<defs>
+  <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#0d1117"/>
+    <stop offset="42%" stop-color="#141b2d"/>
+    <stop offset="72%" stop-color="#262445"/>
+    <stop offset="90%" stop-color="#4a2c40"/>
+    <stop offset="100%" stop-color="#6e3b3b"/>
+  </linearGradient>
+</defs>
+<rect x="0" y="0" width="280" height="46" fill="url(#skyGrad)"/>
+<rect x="18" y="6" width="1" height="1" fill="#fde047" class="s1"/>
+<rect x="44" y="11" width="1" height="1" fill="#fb7185" class="s2"/>
+<rect x="76" y="5" width="1" height="1" fill="#38bdf8" class="s1"/>
+<rect x="108" y="9" width="1" height="1" fill="#a78bfa" class="s2"/>
+<rect x="138" y="4" width="1" height="1" fill="#34d399" class="s1"/>
+<rect x="168" y="8" width="1" height="1" fill="#fbbf24" class="s2"/>
+<rect x="196" y="6" width="1" height="1" fill="#f472b6" class="s1"/>
+<rect x="224" y="12" width="1" height="1" fill="#38bdf8" class="s2"/>
+<rect x="262" y="7" width="1" height="1" fill="#fde047" class="s1"/>
+<rect x="60" y="16" width="1" height="1" fill="#e2e8f0" class="s2"/>
+<rect x="152" y="14" width="1" height="1" fill="#e2e8f0" class="s1"/>
+<rect x="212" y="17" width="1" height="1" fill="#fde68a" class="s2"/>
+<rect x="244" y="5" width="5" height="1" fill="#fde047"/>
+<rect x="243" y="6" width="7" height="5" fill="#fde047"/>
+<rect x="244" y="11" width="5" height="1" fill="#facc15"/>
+<rect x="246" y="6" width="4" height="4" fill="#141b2d"/>
+<rect x="0" y="35" width="280" height="11" fill="#1b2236"/>
+<rect x="12" y="32" width="34" height="3" fill="#1b2236"/>
+<rect x="22" y="29" width="16" height="3" fill="#1b2236"/>
+<rect x="66" y="31" width="42" height="4" fill="#1b2236"/>
+<rect x="78" y="28" width="20" height="3" fill="#1b2236"/>
+<rect x="148" y="30" width="48" height="5" fill="#1b2236"/>
+<rect x="162" y="27" width="22" height="3" fill="#1b2236"/>
+<rect x="218" y="32" width="46" height="3" fill="#1b2236"/>
+<rect x="232" y="29" width="20" height="3" fill="#1b2236"/>
+<rect x="0" y="39" width="280" height="8" fill="#14532d"/>
+<rect x="4" y="37" width="46" height="2" fill="#14532d"/>
+<rect x="88" y="36" width="56" height="3" fill="#14532d"/>
+<rect x="182" y="37" width="64" height="2" fill="#14532d"/>
+<rect x="33" y="22" width="4" height="7" fill="#7c2d12"/>
+<rect x="32" y="21" width="6" height="1" fill="#9a3412"/>
+<g class="smoke-1"><rect x="34" y="18" width="2" height="2" fill="#cbd5e1" opacity="0.55"/></g>
+<g class="smoke-2"><rect x="35" y="15" width="3" height="2" fill="#e2e8f0" opacity="0.4"/></g>
+<rect x="22" y="26" width="14" height="2" fill="#b45309"/>
+<rect x="19" y="28" width="20" height="2" fill="#d97706"/>
+<rect x="16" y="30" width="26" height="2" fill="#b45309"/>
+<rect x="18" y="32" width="22" height="14" fill="#78350f"/>
+<rect x="19" y="32" width="20" height="14" fill="#92400e"/>
+<rect x="22" y="35" width="6" height="5" fill="#451a03"/>
+<rect x="23" y="36" width="4" height="3" fill="#fde047"/>
+<rect x="24" y="36" width="1" height="3" fill="#f59e0b"/>
+<rect x="23" y="37" width="4" height="1" fill="#f59e0b"/>
+<rect x="31" y="36" width="5" height="10" fill="#451a03"/>
+<rect x="32" y="37" width="3" height="9" fill="#78350f"/>
+<rect x="34" y="41" width="1" height="1" fill="#fbbf24"/>
+<rect x="7" y="25" width="2" height="2" fill="#22c55e"/>
+<rect x="6" y="27" width="4" height="3" fill="#16a34a"/>
+<rect x="4" y="30" width="8" height="4" fill="#15803d"/>
+<rect x="3" y="34" width="10" height="5" fill="#166534"/>
+<rect x="7" y="39" width="2" height="7" fill="#78350f"/>
+<rect x="252" y="24" width="2" height="2" fill="#22c55e"/>
+<rect x="250" y="26" width="6" height="3" fill="#16a34a"/>
+<rect x="248" y="29" width="10" height="4" fill="#15803d"/>
+<rect x="246" y="33" width="14" height="6" fill="#166534"/>
+<rect x="252" y="39" width="2" height="7" fill="#78350f"/>
+<rect x="268" y="28" width="2" height="2" fill="#4ade80"/>
+<rect x="266" y="30" width="6" height="3" fill="#22c55e"/>
+<rect x="265" y="33" width="8" height="5" fill="#16a34a"/>
+<rect x="268" y="38" width="2" height="8" fill="#78350f"/>
+<rect x="228" y="30" width="2" height="16" fill="#78350f"/>
+<rect x="224" y="30" width="5" height="1" fill="#78350f"/>
+<rect x="223" y="31" width="3" height="1" fill="#334155"/>
+<rect x="223" y="32" width="3" height="3" fill="#fde047" class="lantern-glow"/>
+<rect x="224" y="33" width="1" height="1" fill="#ffffff"/>
+<rect x="223" y="35" width="3" height="1" fill="#334155"/>
+<rect x="127" y="45" width="24" height="2" fill="#ea580c" opacity="0.35"/>
+<rect x="131" y="45" width="16" height="1" fill="#f59e0b" opacity="0.55"/>
+<g class="ember-rise"><rect x="137" y="36" width="1" height="1" fill="#fde047"/><rect x="140" y="34" width="1" height="1" fill="#fb923c"/></g>
+<g class="flame-flicker">
+  <rect x="138" y="38" width="2" height="2" fill="#fde047"/>
+  <rect x="137" y="40" width="4" height="2" fill="#fb923c"/>
+  <rect x="136" y="42" width="6" height="3" fill="#ef4444"/>
+  <rect x="138" y="42" width="2" height="3" fill="#fef08a"/>
+</g>
+<rect x="134" y="45" width="10" height="1" fill="#78350f"/>
+<rect x="135" y="46" width="8" height="1" fill="#451a03"/>
+<g class="robot-patrol">
+  <g class="robot-flip">
+    <g class="actor-bob">
+      <rect x="-1" y="33" width="1" height="1" fill="#fbbf24"/>
+      <rect x="-1" y="34" width="1" height="1" fill="#94a3b8"/>
+      <rect x="-4" y="35" width="7" height="4" fill="#64748b"/>
+      <rect x="-3" y="35" width="5" height="3" fill="#94a3b8"/>
+      <rect x="-2" y="36" width="5" height="2" fill="#0f172a"/>
+      <rect x="-1" y="36" width="1" height="1" fill="#38bdf8"/>
+      <rect x="1" y="36" width="1" height="1" fill="#38bdf8"/>
+      <rect x="-4" y="39" width="7" height="4" fill="#475569"/>
+      <rect x="-3" y="40" width="5" height="2" fill="#ef4444"/>
+      <rect x="-1" y="40" width="1" height="1" fill="#fde047"/>
+      <rect x="-5" y="39" width="1" height="3" fill="#94a3b8"/>
+      <rect x="3" y="39" width="1" height="3" fill="#94a3b8"/>
+      <rect x="-3" y="43" width="2" height="3" fill="#334155"/>
+      <rect x="0" y="43" width="2" height="3" fill="#334155"/>
+    </g>
+  </g>
+</g>
+<g class="dog-patrol">
+  <g class="dog-flip">
+    <g class="actor-bob">
+      <!-- Tail on left (behind) -->
+      <g class="tail-wag">
+        <rect x="-6" y="41" width="2" height="1" fill="#f59e0b"/>
+        <rect x="-7" y="40" width="1" height="1" fill="#fbbf24"/>
+      </g>
+      <!-- Body -->
+      <rect x="-4" y="41" width="7" height="3" fill="#f59e0b"/>
+      <rect x="-3" y="42" width="4" height="2" fill="#fde68a"/>
+      <!-- Legs -->
+      <rect x="-4" y="44" width="2" height="2" fill="#ea580c"/>
+      <rect x="1" y="44" width="2" height="2" fill="#ea580c"/>
+      <rect x="-4" y="45" width="2" height="1" fill="#fde68a"/>
+      <rect x="1" y="45" width="2" height="1" fill="#fde68a"/>
+      <!-- Red Collar -->
+      <rect x="0" y="40" width="4" height="1" fill="#ef4444"/>
+      <!-- Head facing right -->
+      <rect x="0" y="36" width="5" height="4" fill="#fbbf24"/>
+      <rect x="-1" y="37" width="2" height="3" fill="#b45309"/>
+      <!-- Eye & Nose -->
+      <rect x="3" y="37" width="1" height="1" fill="#0f172a"/>
+      <rect x="5" y="38" width="1" height="2" fill="#fde68a"/>
+      <rect x="6" y="38" width="1" height="1" fill="#0f172a"/>
+    </g>
+  </g>
+</g>
+<rect x="0" y="46" width="280" height="2" fill="#22c55e"/>
+<rect x="0" y="48" width="280" height="2" fill="#16a34a"/>
+<rect x="0" y="50" width="280" height="6" fill="#14532d"/>
+<rect x="12" y="45" width="3" height="1" fill="#4ade80"/>
+<rect x="48" y="45" width="3" height="1" fill="#4ade80"/>
+<rect x="72" y="45" width="3" height="1" fill="#4ade80"/>
+<rect x="98" y="45" width="3" height="1" fill="#4ade80"/>
+<rect x="122" y="45" width="3" height="1" fill="#4ade80"/>
+<rect x="158" y="45" width="3" height="1" fill="#4ade80"/>
+<rect x="188" y="45" width="3" height="1" fill="#4ade80"/>
+<rect x="216" y="45" width="3" height="1" fill="#4ade80"/>
+<rect x="240" y="45" width="3" height="1" fill="#4ade80"/>
+<rect x="260" y="45" width="3" height="1" fill="#4ade80"/>
+<rect x="62" y="45" width="1" height="1" fill="#f43f5e"/>
+<rect x="62" y="46" width="1" height="1" fill="#15803d"/>
+<rect x="114" y="45" width="1" height="1" fill="#fbbf24"/>
+<rect x="114" y="46" width="1" height="1" fill="#15803d"/>
+<rect x="166" y="45" width="1" height="1" fill="#38bdf8"/>
+<rect x="166" y="46" width="1" height="1" fill="#15803d"/>
+<rect x="204" y="45" width="1" height="1" fill="#f472b6"/>
+<rect x="204" y="46" width="1" height="1" fill="#15803d"/>
+<rect x="238" y="45" width="1" height="1" fill="#facc15"/>
+<rect x="238" y="46" width="1" height="1" fill="#15803d"/>
+<rect x="6" y="51" width="2" height="1" fill="#166534"/>
+<rect x="12" y="53" width="3" height="1" fill="#052e16"/>
+<rect x="20" y="51" width="2" height="1" fill="#166534"/>
+<rect x="26" y="53" width="3" height="1" fill="#052e16"/>
+<rect x="34" y="51" width="2" height="1" fill="#166534"/>
+<rect x="40" y="53" width="3" height="1" fill="#052e16"/>
+<rect x="48" y="51" width="2" height="1" fill="#166534"/>
+<rect x="54" y="53" width="3" height="1" fill="#052e16"/>
+<rect x="62" y="51" width="2" height="1" fill="#166534"/>
+<rect x="68" y="53" width="3" height="1" fill="#052e16"/>
+<rect x="76" y="51" width="2" height="1" fill="#166534"/>
+<rect x="82" y="53" width="3" height="1" fill="#052e16"/>
+<rect x="90" y="51" width="2" height="1" fill="#166534"/>
+<rect x="96" y="53" width="3" height="1" fill="#052e16"/>
+<rect x="104" y="51" width="2" height="1" fill="#166534"/>
+<rect x="110" y="53" width="3" height="1" fill="#052e16"/>
+<rect x="118" y="51" width="2" height="1" fill="#166534"/>
+<rect x="124" y="53" width="3" height="1" fill="#052e16"/>
+<rect x="132" y="51" width="2" height="1" fill="#166534"/>
+<rect x="138" y="53" width="3" height="1" fill="#052e16"/>
+<rect x="146" y="51" width="2" height="1" fill="#166534"/>
+<rect x="152" y="53" width="3" height="1" fill="#052e16"/>
+<rect x="160" y="51" width="2" height="1" fill="#166534"/>
+<rect x="166" y="53" width="3" height="1" fill="#052e16"/>
+<rect x="174" y="51" width="2" height="1" fill="#166534"/>
+<rect x="180" y="53" width="3" height="1" fill="#052e16"/>
+<rect x="188" y="51" width="2" height="1" fill="#166534"/>
+<rect x="194" y="53" width="3" height="1" fill="#052e16"/>
+<rect x="202" y="51" width="2" height="1" fill="#166534"/>
+<rect x="208" y="53" width="3" height="1" fill="#052e16"/>
+<rect x="216" y="51" width="2" height="1" fill="#166534"/>
+<rect x="222" y="53" width="3" height="1" fill="#052e16"/>
+<rect x="230" y="51" width="2" height="1" fill="#166534"/>
+<rect x="236" y="53" width="3" height="1" fill="#052e16"/>
+<rect x="244" y="51" width="2" height="1" fill="#166534"/>
+<rect x="250" y="53" width="3" height="1" fill="#052e16"/>
+<rect x="258" y="51" width="2" height="1" fill="#166534"/>
+<rect x="264" y="53" width="3" height="1" fill="#052e16"/>
+<rect x="272" y="51" width="2" height="1" fill="#166534"/>
+<rect x="278" y="53" width="3" height="1" fill="#052e16"/>
+</svg>

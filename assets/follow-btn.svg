@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="156" height="40" viewBox="0 0 156 40" fill="none">
+  <defs>
+    <linearGradient id="btnBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="50%" stop-color="#161b22"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="glowStroke" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="50%" stop-color="#fde047"/>
+      <stop offset="100%" stop-color="#fb7185"/>
+    </linearGradient>
+    <linearGradient id="shimmer" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#fde68a" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="pillClip">
+      <rect x="4" y="4" width="148" height="32" rx="8"/>
+    </clipPath>
+  </defs>
+  <style>
+    @keyframes auraPulse {
+      0%, 100% { opacity: 0.45; stroke-width: 2; }
+      50%      { opacity: 0.95; stroke-width: 3.5; }
+    }
+    @keyframes sweepShimmer {
+      0%   { transform: translateX(-100px) skewX(-20deg); }
+      45%, 100% { transform: translateX(210px) skewX(-20deg); }
+    }
+    .aura { animation: auraPulse 2.2s ease-in-out infinite; }
+    .sweep { animation: sweepShimmer 3.4s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .aura, .sweep { animation: none; }
+    }
+  </style>
+
+  <!-- Pulsing Outer Glow Ring -->
+  <rect class="aura" x="3" y="3" width="150" height="34" rx="9" stroke="url(#glowStroke)" fill="none"/>
+
+  <!-- Main Pill Body -->
+  <rect x="4" y="4" width="148" height="32" rx="8" fill="url(#btnBg)" stroke="url(#glowStroke)" stroke-width="1.4"/>
+
+  <!-- Sweeping Golden Shimmer -->
+  <g clip-path="url(#pillClip)">
+    <rect class="sweep" x="0" y="0" width="52" height="40" fill="url(#shimmer)"/>
+  </g>
+
+  <!-- GitHub Octocat Mark -->
+  <path transform="translate(26, 11) scale(0.75)" fill="#fde68a" fill-rule="evenodd" clip-rule="evenodd" d="M12 1C5.923 1 1 5.923 1 12c0 4.867 3.149 8.979 7.521 10.436.55.096.756-.233.756-.522 0-.262-.013-1.128-.013-2.049-2.764.509-3.479-.674-3.699-1.292-.124-.317-.66-1.293-1.127-1.554-.385-.207-.936-.715-.014-.729.866-.014 1.485.797 1.691 1.128.99 1.663 2.571 1.196 3.204.907.096-.715.385-1.196.701-1.471-2.448-.275-5.005-1.224-5.005-5.432 0-1.196.426-2.186 1.128-2.956-.111-.275-.496-1.402.11-2.915 0 0 .921-.288 3.024 1.128a10.193 10.193 0 0 1 2.75-.371c.936 0 1.871.123 2.75.371 2.104-1.43 3.025-1.128 3.025-1.128.605 1.513.221 2.64.111 2.915.701.77 1.127 1.747 1.127 2.956 0 4.222-2.571 5.157-5.019 5.432.399.344.743 1.004.743 2.035 0 1.471-.014 2.654-.014 3.025 0 .289.206.632.756.522C19.851 20.979 23 16.854 23 12c0-6.077-4.922-11-11-11Z"/>
+
+  <!-- FOLLOW Label -->
+  <text x="92" y="24.5" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="800" fill="#ffffff" letter-spacing="1.4">FOLLOW</text>
+</svg>
