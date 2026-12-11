@@ -1,53 +1,96 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="240" viewBox="0 0 840 240">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="240" viewBox="0 0 840 240" fill="none" role="img" aria-label="Jonathan Rafael Núñez Galvez — Software Developer">
   <defs>
-    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#1c1408"/>
-      <stop offset="55%" stop-color="#0d1117"/>
-      <stop offset="100%" stop-color="#0d1117"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="55%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#161b22"/>
     </linearGradient>
-    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#f59e0b"/>
-      <stop offset="50%" stop-color="#fde047"/>
-      <stop offset="100%" stop-color="#fb7185"/>
+    <linearGradient id="nameFill" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#e2e8f0"/>
+      <stop offset="45%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
     </linearGradient>
-    <clipPath id="frame"><rect width="840" height="240" rx="10"/></clipPath>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#38bdf8" stroke-opacity=".06"/>
+    </pattern>
+    <clipPath id="round">
+      <rect width="840" height="240" rx="14"/>
+    </clipPath>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
   </defs>
+
   <style>
-    @keyframes ld {
-      0% { transform: translate3d(0,-72px,0); opacity: 0; }
-      9% { transform: translate3d(0,5px,0); opacity: 1; }
-      13% { transform: translate3d(0,-3px,0); opacity: 1; }
-      16%, 86% { transform: translate3d(0,0,0); opacity: 1; }
-      93% { transform: translate3d(0,16px,0); opacity: 0; }
-      100% { transform: translate3d(0,-72px,0); opacity: 0; }
+    .eyebrow, .name1, .name2, .subtitle, .terminal { opacity: 0; }
+    .eyebrow  { animation: reveal .8s cubic-bezier(.22,1,.36,1) .10s forwards; }
+    .name1    { animation: reveal .8s cubic-bezier(.22,1,.36,1) .25s forwards; }
+    .name2    { animation: reveal .8s cubic-bezier(.22,1,.36,1) .38s forwards; }
+    .subtitle { animation: reveal .8s cubic-bezier(.22,1,.36,1) .52s forwards; }
+    .terminal { animation: reveal .9s cubic-bezier(.22,1,.36,1) .65s forwards; }
+    .bar { transform-origin: 48px 211px; transform: scaleX(0); animation: grow .8s cubic-bezier(.22,1,.36,1) .85s forwards; }
+    .pixel { animation: twinkle 3s steps(2) infinite; }
+    .pixel.d1 { animation-delay: .5s; }
+    .pixel.d2 { animation-delay: 1s; }
+    @keyframes reveal {
+      from { opacity: 0; transform: translateY(10px); }
+      to   { opacity: 1; transform: translateY(0); }
     }
-    @keyframes sf {
-      0%, 10% { opacity: 0; transform: translate3d(0,6px,0); }
-      18%, 86% { opacity: 1; transform: translate3d(0,0,0); }
-      94%, 100% { opacity: 0; }
-    }
-    .dc { will-change: transform, opacity; animation: ld 7.5s cubic-bezier(.22,1,.36,1) infinite; }
-    .st { will-change: transform, opacity; animation: sf 7.5s ease-in-out infinite; }
+    @keyframes grow { to { transform: scaleX(1); } }
+    @keyframes twinkle { 0%, 100% { opacity: 1; } 50% { opacity: .2; } }
     @media (prefers-reduced-motion: reduce) {
-      .dc, .st { animation: none; opacity: 1; transform: none; }
+      .eyebrow, .name1, .name2, .subtitle, .terminal, .pixel, .bar {
+        animation: none; opacity: 1; transform: none;
+      }
     }
   </style>
-  <g clip-path="url(#frame)">
-    <rect width="840" height="240" fill="url(#sky)"/>
-    <rect x="80" y="168" width="680" height="2" fill="url(#glow)" opacity="0.85"/>
-    <text class="dc" x="214" y="108" text-anchor="middle" font-family="'Segoe UI',sans-serif" font-size="42" font-weight="800" fill="#fff" style="animation-delay:0.00s">J</text>
-    <text class="dc" x="238" y="108" text-anchor="middle" font-family="'Segoe UI',sans-serif" font-size="42" font-weight="800" fill="#fff" style="animation-delay:0.05s">o</text>
-    <text class="dc" x="262" y="108" text-anchor="middle" font-family="'Segoe UI',sans-serif" font-size="42" font-weight="800" fill="#fff" style="animation-delay:0.10s">n</text>
-    <text class="dc" x="286" y="108" text-anchor="middle" font-family="'Segoe UI',sans-serif" font-size="42" font-weight="800" fill="#fff" style="animation-delay:0.15s">a</text>
-    <text class="dc" x="308" y="108" text-anchor="middle" font-family="'Segoe UI',sans-serif" font-size="42" font-weight="800" fill="#fff" style="animation-delay:0.20s">t</text>
-    <text class="dc" x="328" y="108" text-anchor="middle" font-family="'Segoe UI',sans-serif" font-size="42" font-weight="800" fill="#fff" style="animation-delay:0.25s">h</text>
-    <text class="dc" x="352" y="108" text-anchor="middle" font-family="'Segoe UI',sans-serif" font-size="42" font-weight="800" fill="#fff" style="animation-delay:0.30s">a</text>
-    <text class="dc" x="376" y="108" text-anchor="middle" font-family="'Segoe UI',sans-serif" font-size="42" font-weight="800" fill="#fff" style="animation-delay:0.35s">n</text>
-    <text class="dc" x="430" y="108" text-anchor="middle" font-family="'Segoe UI',sans-serif" font-size="42" font-weight="800" fill="#fff" style="animation-delay:0.50s">N</text>
-    <text class="dc" x="458" y="108" text-anchor="middle" font-family="'Segoe UI',sans-serif" font-size="42" font-weight="800" fill="#fff" style="animation-delay:0.55s">ú</text>
-    <text class="dc" x="482" y="108" text-anchor="middle" font-family="'Segoe UI',sans-serif" font-size="42" font-weight="800" fill="#fff" style="animation-delay:0.60s">ñ</text>
-    <text class="dc" x="506" y="108" text-anchor="middle" font-family="'Segoe UI',sans-serif" font-size="42" font-weight="800" fill="#fff" style="animation-delay:0.65s">e</text>
-    <text class="dc" x="528" y="108" text-anchor="middle" font-family="'Segoe UI',sans-serif" font-size="42" font-weight="800" fill="#fff" style="animation-delay:0.70s">z</text>
-    <text class="st" x="420" y="148" text-anchor="middle" font-family="'Segoe UI',sans-serif" font-size="18" font-weight="600" fill="#fde68a">Jonathan Rafael Núñez Galvez</text>
+
+  <g clip-path="url(#round)">
+    <rect width="840" height="240" fill="url(#bg)"/>
+    <rect width="840" height="240" fill="url(#grid)"/>
+
+    <circle cx="706" cy="42" r="96" fill="#38bdf8" opacity=".16" filter="url(#glow)"/>
+    <circle cx="772" cy="214" r="82" fill="#a78bfa" opacity=".14" filter="url(#glow)"/>
+
+    <g class="terminal">
+      <rect x="566" y="62" width="222" height="116" rx="10" fill="#0b1220" stroke="#30363d"/>
+      <path d="M566 72a10 10 0 0 1 10-10h202a10 10 0 0 1 10 10v16H566z" fill="#161b22"/>
+      <circle cx="582" cy="71" r="4" fill="#ef4444"/>
+      <circle cx="596" cy="71" r="4" fill="#f59e0b"/>
+      <circle cx="610" cy="71" r="4" fill="#22c55e"/>
+      <text x="582" y="108" font-family="Fira Code, Consolas, monospace" font-size="12" fill="#8b949e">&gt; whoami</text>
+      <text x="582" y="128" font-family="Fira Code, Consolas, monospace" font-size="12" fill="#38bdf8">jonathan.nunez</text>
+      <text x="582" y="152" font-family="Fira Code, Consolas, monospace" font-size="12" fill="#8b949e">&gt; focus</text>
+      <text x="582" y="172" font-family="Fira Code, Consolas, monospace" font-size="12" fill="#4ade80">full-stack · systems</text>
+    </g>
+
+    <g class="eyebrow">
+      <text x="48" y="66" font-family="Segoe UI, -apple-system, Arial, sans-serif" font-size="13" letter-spacing="3.5" fill="#8b949e">HELLO, WORLD — I AM</text>
+    </g>
+
+    <g class="name1">
+      <text x="48" y="118" font-family="Segoe UI, -apple-system, Arial, sans-serif" font-size="42" font-weight="700" fill="url(#nameFill)">Jonathan Rafael</text>
+    </g>
+
+    <g class="name2">
+      <text x="48" y="164" font-family="Segoe UI, -apple-system, Arial, sans-serif" font-size="42" font-weight="700" fill="url(#nameFill)">Núñez Galvez</text>
+    </g>
+
+    <g class="subtitle">
+      <text x="48" y="198" font-family="Segoe UI, -apple-system, Arial, sans-serif" font-size="15" fill="#94a3b8">Software Developer · Full-Stack · Systems</text>
+    </g>
+
+    <rect class="bar" x="48" y="210" width="120" height="3" rx="1.5" fill="url(#line)"/>
+
+    <g>
+      <rect x="466" y="96" width="8" height="8" fill="#38bdf8" class="pixel"/>
+      <rect x="486" y="78" width="6" height="6" fill="#a78bfa" class="pixel d1"/>
+      <rect x="452" y="126" width="5" height="5" fill="#fbbf24" class="pixel d2"/>
+      <rect x="508" y="116" width="7" height="7" fill="#4ade80" class="pixel d1"/>
+    </g>
   </g>
 </svg>
