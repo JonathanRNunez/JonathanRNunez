@@ -74,16 +74,6 @@ I am **Jonathan Rafael Núñez Galvez**. I am an Information Technology Engineer
 - My expertise includes software development, database architecture, and Linux/VPS infrastructure management.
 - I focus on problem-solving and enhancing business efficiency through software.
 
-### Sobre mí
-
-Soy **Jonathan Rafael Núñez Galvez**. Soy Ingeniero en Tecnologías de la Información con una Maestría en Nanotecnología.
-- Llevo más de 15 años programando y desarrollando software y soluciones FullStack.
-- He liderado equipos de desarrollo de hasta 8 personas.
-- Análisis, mejora y optimización de procesos.
-- He desarrollado proyectos para empresas, fábricas, iglesias y escuelas privadas.
-- He llevado a cabo desarrollo de software, arquitectura de bases de datos, gestión de infraestructura Linux/VPS.
-- Resolución de problemas, lo que y mejorar la eficiencia de las empresas por medio de software.
-
 <div align="center">
   <img src="./assets/divider-colorful.svg" alt="" width="100%" />
 </div>
@@ -102,7 +92,7 @@ Soy **Jonathan Rafael Núñez Galvez**. Soy Ingeniero en Tecnologías de la Info
   <img src="./assets/divider-colorful.svg" alt="" width="100%" />
 </div> -->
 
-### Some of my Projects -- Algunos de mis proyectos
+### Some of my Projects
 
 <!-- EDITAR: cambia nombre, enlace, descripción y el repo de cada badge -->
 
@@ -183,7 +173,7 @@ Soy **Jonathan Rafael Núñez Galvez**. Soy Ingeniero en Tecnologías de la Info
   <img src="./assets/divider-colorful.svg" alt="" width="100%" />
 </div>
 
-### Let's Connect -- Pongámonos en contacto
+### Let's Connect
 
 - **Correo:** ingejonathan@proton.me 📫
 - **Linkedin:** [jonathanrafaelng](https://www.linkedin.com/in/jonathanrafaelng) 💬

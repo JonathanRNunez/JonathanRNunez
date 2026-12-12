@@ -64,16 +64,6 @@ whoami:
 
 <br clear="right" />
 
-### About Me
-
-I am **Jonathan Rafael Núñez Galvez**. I am an Information Technology Engineer with a Master’s degree in Nanotechnology.
-- I have over 15 years of experience in programming and developing full-stack software and solutions.
-- I have led development teams of up to 8 people.
-- I specialize in the analysis, improvement, and optimization of processes.
-- I have developed projects for companies, manufacturing facilities, churches, and private schools.
-- My expertise includes software development, database architecture, and Linux/VPS infrastructure management.
-- I focus on problem-solving and enhancing business efficiency through software.
-
 ### Sobre mí
 
 Soy **Jonathan Rafael Núñez Galvez**. Soy Ingeniero en Tecnologías de la Información con una Maestría en Nanotecnología.
@@ -102,7 +92,7 @@ Soy **Jonathan Rafael Núñez Galvez**. Soy Ingeniero en Tecnologías de la Info
   <img src="./assets/divider-colorful.svg" alt="" width="100%" />
 </div> -->
 
-### Some of my Projects -- Algunos de mis proyectos
+### Algunos de mis proyectos
 
 <!-- EDITAR: cambia nombre, enlace, descripción y el repo de cada badge -->
 
@@ -183,7 +173,7 @@ Soy **Jonathan Rafael Núñez Galvez**. Soy Ingeniero en Tecnologías de la Info
   <img src="./assets/divider-colorful.svg" alt="" width="100%" />
 </div>
 
-### Let's Connect -- Pongámonos en contacto
+### Pongámonos en contacto
 
 - **Correo:** ingejonathan@proton.me 📫
 - **Linkedin:** [jonathanrafaelng](https://www.linkedin.com/in/jonathanrafaelng) 💬
