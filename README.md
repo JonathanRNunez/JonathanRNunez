@@ -10,8 +10,8 @@
 
 <!-- Idiomas -->
 <p align="center">
-  <a href="README.md">English</a> |
-  <a href="README.es.md">Español</a>
+  <a href="README.md">Español</a> |
+  <a href="README.en.md">English</a>
 </p>
 
 <p align="center">
@@ -64,15 +64,15 @@ whoami:
 
 <br clear="right" />
 
-### About Me
+### Sobre mí
 
-I am **Jonathan Rafael Núñez Galvez**. I am an Information Technology Engineer with a Master’s degree in Nanotechnology.
-- I have over 15 years of experience in programming and developing full-stack software and solutions.
-- I have led development teams of up to 8 people.
-- I specialize in the analysis, improvement, and optimization of processes.
-- I have developed projects for companies, manufacturing facilities, churches, and private schools.
-- My expertise includes software development, database architecture, and Linux/VPS infrastructure management.
-- I focus on problem-solving and enhancing business efficiency through software.
+Soy **Jonathan Rafael Núñez Galvez**. Soy Ingeniero en Tecnologías de la Información con una Maestría en Nanotecnología.
+- Llevo más de 15 años programando y desarrollando software y soluciones FullStack.
+- He liderado equipos de desarrollo de hasta 8 personas.
+- Análisis, mejora y optimización de procesos.
+- He desarrollado proyectos para empresas, fábricas, iglesias y escuelas privadas.
+- He llevado a cabo desarrollo de software, arquitectura de bases de datos, gestión de infraestructura Linux/VPS.
+- Resolución de problemas, lo que y mejorar la eficiencia de las empresas por medio de software.
 
 <div align="center">
   <img src="./assets/divider-colorful.svg" alt="" width="100%" />
@@ -92,7 +92,7 @@ I am **Jonathan Rafael Núñez Galvez**. I am an Information Technology Engineer
   <img src="./assets/divider-colorful.svg" alt="" width="100%" />
 </div> -->
 
-### Some of my Projects
+### Algunos de mis proyectos
 
 <!-- EDITAR: cambia nombre, enlace, descripción y el repo de cada badge -->
 
@@ -173,7 +173,7 @@ I am **Jonathan Rafael Núñez Galvez**. I am an Information Technology Engineer
   <img src="./assets/divider-colorful.svg" alt="" width="100%" />
 </div>
 
-### Let's Connect
+### Pongámonos en contacto
 
 - **Correo:** ingejonathan@proton.me 📫
 - **Linkedin:** [jonathanrafaelng](https://www.linkedin.com/in/jonathanrafaelng) 💬
