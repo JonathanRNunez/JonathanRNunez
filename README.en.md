@@ -78,7 +78,7 @@ I am **Jonathan Rafael Núñez Galvez**. I am an Information Technology Engineer
   <img src="./assets/divider-colorful.svg" alt="" width="100%" />
 </div>
 
-<!-- ### Tech Stack & Coding Agents
+### Tech Stack & Coding Agents
 
 <p align="center">
   <img src="./assets/tech-stack-labeled.svg" alt="Tech Stack Logos with Labels" width="576" />
@@ -86,11 +86,11 @@ I am **Jonathan Rafael Núñez Galvez**. I am an Information Technology Engineer
 
 <p align="center">
   <img src="./assets/coding-agents-labeled.svg" alt="Coding Agents" width="440" />
-</p> -->
+</p>
 
-<!-- <div align="center">
+<div align="center">
   <img src="./assets/divider-colorful.svg" alt="" width="100%" />
-</div> -->
+</div>
 
 ### Some of my Projects
 
@@ -136,6 +136,8 @@ I am **Jonathan Rafael Núñez Galvez**. I am an Information Technology Engineer
 </div>
 
 ### GitHub Stats & Contribution Snake
+
+<p>*I use Bitbucket and Gitlab, in addition to Github; So my record of contributions is distributed among the three platforms.</p>
 
 <div align="center">
   <picture>
